@@ -1,0 +1,279 @@
+
+#logo img{
+
+    padding: 10px;
+    border-radius: 100px;
+
+}
+
+#logo{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+#menu a{
+
+    text-decoration: none;
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+
+header{
+
+    background: #111111;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    
+
+}   
+
+
+
+body{
+
+    background: linear-gradient(to left, #fff, #e0a5e7cb);
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+
+}
+
+
+.producto-card img{
+
+    width: 80%;
+    height: 50%;
+    border-radius: 35px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 4px #374d53;
+
+}
+
+#productosGrid{
+
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 25px;
+padding: 20px;
+
+}
+
+h3{
+
+    display: flex;
+    margin: 20px auto;
+    text-align: center;
+    justify-content: center;
+    font-size: 2.0rem;
+
+}
+.menu{
+
+    background: linear-gradient(#111111, #363131, #111111);
+    padding: 20px;
+    display: flex;
+
+
+}
+
+.menu a{
+
+
+    color: #af9ecf;
+    padding: auto;
+    margin: auto;
+    font-size: 1.2rem;
+    
+
+}
+
+
+.producto-card{
+
+    background: linear-gradient(#80619e, #4476e0a9, #1a064b);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 8px 20px #111;
+    transition: all 0.2s ease;
+
+
+}
+
+.producto-card:hover{
+
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px #1c162c;
+    background: #edd8f1;
+
+}       
+
+.producto-card h1{
+
+    font-size: 1.8rem;
+    margin:10px 0;
+    color: #21192e;
+
+}
+
+.producto-card p{
+
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 10px 0;
+    color: rgba(186, 184, 194, 0.678);
+
+}
+
+
+.producto-card button{
+
+    background-color: #534876;
+    color: antiquewhite;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 8px #111;
+
+}
+
+
+.producto-card button:hover{
+
+    background-color: #402363;
+    transform: scale(1.05);
+    box-shadow: 0 5px 12px #111;
+
+
+}
+
+
+footer{
+
+
+    background-color: #2d1b2d;
+    color: #fff;
+    padding: 10px;
+    display: flex;
+
+
+
+
+
+}
+
+#redes{
+
+    display: grid;
+    margin: auto;
+    padding: 5px;
+    align-items: center;
+    max-width: 400px;
+    min-width: 200px;
+    width: 100%; 
+    justify-content: center;
+    height: 350px;
+    max-height: 350px;
+    place-items: center;   
+}
+
+#redes h3{
+
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+#redes img, #redes a{
+
+    text-decoration: none;
+    display: flex;
+    color: white;
+    width: 50px;
+    margin: auto;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    border-radius: 50px;
+}
+
+
+#contacto{
+
+    display: grid;
+    margin: auto;
+    padding: 5px;
+    align-items: center;
+    max-width: 400px;
+    min-width: 200px;
+    width: 100%; 
+    justify-content: center;
+    height: 350px;
+    max-height: 350px;
+    place-items: center;
+
+}
+
+#contacto h3, p{
+
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+#contacto a{
+
+    text-decoration: none;
+    display: flex;
+    color: white;
+    width: 50px;
+    margin: auto;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+#sobrenosotros{
+
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    padding: 5px;
+    align-items: center;
+    max-width: 400px;
+    min-width: 200px;
+    width: 100%; 
+    justify-content: center;
+    height: 350px;
+    max-height: 350px;
+
+
+
+}
+
+
+#sobrenosotros p{
+
+    font-weight: normal;
+    display: flex;
+
+}
